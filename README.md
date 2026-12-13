@@ -3,10 +3,11 @@
 ## 📂 Samenvatting en opdrachten
 
 <!-- FILE_TREE_START -->
-_41 documents across 15 courses_
+_42 documents across 16 courses_
 
 | Course | 📚 Summaries | 📝 Assignments | 📎 Other |
 |:--|:--|:--|:--|
+| **INFOCC** | 📕 [Summary](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFOCC%5D%20Samenvatting/main.pdf) | · | · |
 | **INFOCE** | 📕 [Summary](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFOCE%5D%20Samenvatting/main.pdf) | · | · |
 | **INFODB** | 📕 [Summary](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFODB%5D%20Samenvatting/main.pdf) | · | · |
 | **INFODS** | 📕 [Summary](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFODS%5D%20Samenvatting/main.pdf) | · | · |
