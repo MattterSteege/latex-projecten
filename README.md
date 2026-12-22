@@ -3,12 +3,12 @@
 ## 📂 Samenvatting en opdrachten
 
 <!-- FILE_TREE_START -->
-_42 documents across 16 courses_
+_43 documents across 16 courses_
 
 | Course | 📚 Summaries | 📝 Assignments | 📎 Other |
 |:--|:--|:--|:--|
 | **INFOCC** | 📕 [Summary](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFOCC%5D%20Samenvatting/main.pdf) | · | · |
-| **INFOCE** | 📕 [Summary](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFOCE%5D%20Samenvatting/main.pdf) | · | · |
+| **INFOCE** | 📕 [Summary](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFOCE%5D%20Samenvatting/main.pdf) | 📕 [individual](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFOCE%5D%20Opdracht/individual.pdf) | · |
 | **INFODB** | 📕 [Summary](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFODB%5D%20Samenvatting/main.pdf) | · | · |
 | **INFODS** | 📕 [Summary](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFODS%5D%20Samenvatting/main.pdf) | · | · |
 | **INFOFP** | 📕 [Summary](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFOFP%5D%20Samenvatting/main.pdf) | 📕 [deliverable](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFOFP%5D%20Opdracht/deliverable.pdf)<br>📕 [Assignment](https://github.com/MattterSteege/latex-projecten/blob/master/%5BINFOFP%5D%20Opdracht/main.pdf) | · |
